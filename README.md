@@ -1,15 +1,58 @@
-# IT Company Website
+# IT Company Website - TechSolutions
 
-Современный корпоративный сайт IT-компании, разработанный с использованием React и современных веб-технологий.
+🚀 Современный корпоративный сайт IT-компании, созданный с использованием React 18, TypeScript и Tailwind CSS.
+
+## 🎯 Быстрый старт для Cursor AI + WSL
+
+### Предварительные требования
+- Node.js 18+ (рекомендуется использовать nvm)
+- npm или yarn
+- Git
+
+### ⚡ Установка и запуск (1 минута)
+
+```bash
+# Клонирование репозитория
+git clone https://github.com/mienix/it-company-website.git
+cd it-company-website
+
+# Переход в директорию frontend
+cd frontend
+
+# Установка зависимостей (быстрая установка)
+npm ci
+
+# Запуск dev сервера
+npm run dev
+```
+
+### 🔧 Настройка для Cursor AI в WSL
+
+1. **Откройте проект в Cursor AI**:
+   ```bash
+   cursor .
+   ```
+
+2. **Рекомендуемые расширения** (автоматически предложатся):
+   - ES7+ React/Redux/React-Native snippets
+   - Tailwind CSS IntelliSense
+   - TypeScript Importer
+   - Auto Rename Tag
+
+3. **Настройки TypeScript**: Проект уже настроен с `tsconfig.json`
+
+4. **Hot Reload**: Автоматически работает с Vite
 
 ## 🚀 Технологический стек
 
-- **Frontend**: React 18 + TypeScript
-- **Сборщик**: Vite
-- **Стилизация**: Tailwind CSS
-- **UI Компоненты**: shadcn/ui
-- **Иконки**: Lucide React
-- **Графики**: Recharts
+| Технология | Версия | Назначение |
+|------------|--------|------------|
+| **React** | 18.x | UI библиотека |
+| **TypeScript** | 5.x | Типизация |
+| **Vite** | 5.x | Сборщик и dev сервер |
+| **Tailwind CSS** | 3.x | CSS фреймворк |
+| **shadcn/ui** | Latest | UI компоненты |
+| **Lucide React** | Latest | Иконки |
 
 ## 📋 Функциональность
 
@@ -18,31 +61,8 @@
 - ✅ Секции: Hero, О компании, Услуги, Контакты
 - ✅ Оптимизированная производительность
 - ✅ SEO-дружественная структура
-
-## 🛠️ Установка и запуск
-
-### Предварительные требования
-- Node.js 18+ 
-- npm или yarn
-
-### Локальная разработка
-
-```bash
-# Клонирование репозитория
-git clone <repository-url>
-cd it-company-website
-
-# Переход в директорию frontend
-cd frontend
-
-# Установка зависимостей
-npm install
-
-# Запуск dev сервера
-npm run dev
-```
-
-Приложение будет доступно по адресу: http://localhost:5173
+- ✅ TypeScript для типобезопасности
+- ✅ Готов для Cursor AI WSL
 
 ### Сборка для продакшена
 
